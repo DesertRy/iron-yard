@@ -55,7 +55,7 @@ The two source files come from the [IRONLINE project](https://github.com/cktang8
 
 The runner and heavy use recolored uniform parts and different proportions. `art_source/yard/build_gear.py` creates custom headgear, harness, scarf and armor in Blender. `scripts/enemy_gear.gd` attaches them to the animated bones.
 
-`assets/enemies/krait.glb` reuses the soldier skeleton, mask, eyes, boots and some animations. `art_source/yard/build_krait.py` creates the fighter’s body, red and gold gear, gloves, headband and custom moves in Blender. His stance, salute, charge preparation, knee strike and punch combination were created for this character. `art_source/build_ring.py` synthesizes the entrance, gong and charge sounds.
+`assets/enemies/krait.glb` reuses the soldier skeleton, mask, eyes, boots and some animations. `art_source/yard/build_krait.py` creates the fighter’s body, red and gold gear, gloves, headband and custom moves in Blender, including the guard, feint, dash, flying knee, sweep, stagger, roar and punch combinations. `art_source/build_ring.py` synthesizes the entrance, gong and charge sounds. `art_source/build_krait_audio.py` synthesizes the Bloodlust loop and combat cues and layers the existing grunt recordings 4–6 for the roar.
 
 ## Industrial yard
 
