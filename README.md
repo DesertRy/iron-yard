@@ -1,6 +1,6 @@
 # IRON YARD
 
-**Single-player wave survival · Windows x64 · English / Magyar**
+**Single-player wave survival · Windows x64 · English / Hungarian**
 
 [**Download Iron Yard v0.1.0 for Windows**](https://github.com/DesertRy/iron-yard/releases/download/v0.1.0/Iron-Yard-v0.1.0-Windows-x64.zip)  ·  [All releases](https://github.com/DesertRy/iron-yard/releases)  ·  [Report a bug](https://github.com/DesertRy/iron-yard/issues)
 
@@ -16,22 +16,21 @@ Survive the night in an industrial yard with a six-shot revolver and a butterfly
 
 This is an unsigned Windows playtest. Use the official release linked above. A SHA-256 checksum is included on the release page.
 
-## Magyar
+## Controls
 
-[**Játék letöltése Windowsra**](https://github.com/DesertRy/iron-yard/releases/download/v0.1.0/Iron-Yard-v0.1.0-Windows-x64.zip)
+Press **F1** for the full list and open **Settings** to change your bindings. The game starts in English. Press **F3** to switch between English and Hungarian.
 
-Csomagold ki a ZIP-et, és indítsd el az **IronYard.exe** fájlt. Az **F3** magyarra vált. Nem kell telepíteni semmit. Az első indításkor Rook megmutatja az alapokat, ha a gyakorlókört választod.
-
-Az első két hullámban a katonák ököllel támadnak. A harmadiktól már pisztoly, katana és gépkarabély is van náluk. Minden ötödik hullámban győzd le Kraitot és a kísérőit. A pultnál az **E** megnyitja a boltot. Amikor készen állsz, a türkiz körben az **E** indítja a következő öt hullámot.
-
-| Key / Gomb | English | Magyar |
-| --- | --- | --- |
-| WASD · Shift | Move · sprint | Mozgás · futás |
-| Shift × 2, hold · Ctrl | Tactical sprint · slide | Taktikai sprint · csúszás |
-| Left / right mouse | Fire / aim | Lövés / célzás |
-| 2 · 3 · R | Revolver · knife · reload | Revolver · kés · újratöltés |
-| E | Interact | Interakció |
-| Esc · F1 | Pause · controls | Szünet · irányítás |
-| F3 · F11 | Language · fullscreen | Nyelv · teljes képernyő |
+| Key | Action |
+| --- | --- |
+| WASD · Shift | Move · sprint |
+| Double-tap Shift and hold | Tactical sprint |
+| Ctrl during tactical sprint | Slide |
+| C · Space | Crouch · jump |
+| Left / right mouse | Fire / aim with the revolver, slash / stab with the knife |
+| 2 · 3 · Mouse wheel | Equip revolver · equip knife · switch weapons |
+| R · F | Reload · inspect |
+| E | Talk to Rook or start the next five waves from the teal circle |
+| Esc · F1 | Pause · controls |
+| F3 · F11 | Switch language · toggle fullscreen |
 
 [Asset credits](THIRD_PARTY_ASSETS.md) · [Godot Engine](https://godotengine.org/license/)
